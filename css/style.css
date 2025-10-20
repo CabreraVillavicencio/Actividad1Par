@@ -1,0 +1,41 @@
+.encabezado{
+    text-align: right;
+    border-top: 30px solid #28a745;
+}
+.inicio{
+    text-align: center;
+}
+table{
+    margin: auto;
+}
+.lema{
+    text-align: center;
+}
+.encabezado{
+    text-align: right;
+}
+.conceptosbasicos{
+    text-align: center;
+}
+.regreso{
+    text-align: right;
+}
+.tablasylistas {
+    text-align: center;
+}
+.imagenesyvideos {
+    text-align: center;
+}
+.margen {
+    padding-left: 15%;
+    padding-right: 15%;
+}
+.sub {
+    padding-left: 5%;
+}
+.boton {
+    text-align: center;
+}
+.color {
+    border-bottom: 30px solid #28a745;
+}
